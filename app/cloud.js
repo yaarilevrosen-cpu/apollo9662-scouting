@@ -336,7 +336,7 @@ async function gate(mode){
 }
 /* נכנסת מחדש עם מזהה חדש: הרשומות שלא נשלחו עוברות איתה, לא נשארות תקועות בטלפון */
 function migrate(from,to){
-  try{for(const pre of ["bbz-pending:","bbz-pitpending:","bbz-draft:","bbz-profile:"]){
+  try{for(const pre of ["bbz-pending:","bbz-pitpending:","bbz-draft:","bbz-profile:","bbz-train:"]){
     const v=localStorage.getItem(pre+from);if(v==null)continue;
     if(pre==="bbz-pending:"||pre==="bbz-pitpending:"){let a={},b={};try{a=JSON.parse(v)||{};b=JSON.parse(localStorage.getItem(pre+to)||"{}")||{};}catch(e){}
       localStorage.setItem(pre+to,JSON.stringify({...a,...b}));}

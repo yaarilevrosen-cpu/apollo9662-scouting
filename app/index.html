@@ -396,6 +396,47 @@ svg .he{font-family:var(--f-body)}
 .matchrow span{direction:ltr;unicode-bidi:isolate;border-radius:8px;padding:4px 8px;font-size:12px;font-family:var(--f-num)}
 .matchrow .r{background:var(--red-soft)}.matchrow .b{background:var(--blue-soft)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* הכשרה */
+.tr-hero{background:linear-gradient(135deg,var(--honey-soft),var(--surface) 70%)}
+.tr-hero-in{display:flex;gap:16px;align-items:center}
+.tr-ring{width:84px;height:84px;flex:none}.tr-ring text{font-family:var(--f-num)}.tr-ring circle:last-of-type{transition:stroke-dashoffset .6s ease}
+.tr-title{font:400 24px/1.2 var(--f-display);margin:0 0 4px}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:14px}
+.tr-card{display:grid;gap:12px;align-content:start}
+.tr-card-h{display:flex;gap:12px;align-items:flex-start}.tr-card-h b{font:400 20px/1.2 var(--f-display)}
+.tr-ic{width:44px;height:44px;border-radius:12px;display:inline-grid;place-items:center;background:var(--honey);color:var(--on-honey);font-size:24px;flex:none}
+.tr-bar{height:8px;border-radius:99px;background:var(--sunk);overflow:hidden}.tr-bar i{display:block;height:100%;background:var(--honey);border-radius:99px;transition:width .4s}
+.tr-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.tr-list button{display:flex;gap:10px;align-items:center;width:100%;min-height:44px;border:0;background:transparent;border-radius:10px;padding:6px 8px;font:inherit;font-weight:600;color:var(--ink);text-align:start;cursor:pointer}
+.tr-list button:hover{background:var(--sunk)}.tr-list button span{width:24px;text-align:center}
+.tr-list button.on{color:var(--good)}.tr-list button.on span{font-weight:800}
+.tr-card-f{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tr-play{border:2px dashed var(--honey)}
+.tr-cert{display:flex;gap:16px;align-items:center;margin-top:14px;border:2px solid var(--honey);background:var(--honey-soft)}
+.tr-big{font-size:48px;line-height:1}
+.tr-lesson{display:grid;gap:14px}
+.tr-crumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tr-steps{display:flex;gap:4px}.tr-steps i{flex:1;height:6px;border-radius:99px;background:var(--sunk)}.tr-steps i.on{background:var(--honey)}.tr-steps i.cur{background:var(--honey-ink);opacity:.7}
+.tr-h{display:flex;gap:12px;align-items:center;font:400 22px/1.3 var(--f-display);margin:0}
+.tr-body{font-size:16px;line-height:1.6}.tr-body p{margin:0 0 10px}.tr-body .notes li{background:var(--sunk);border-radius:10px;padding:10px 12px}
+.tr-time{display:flex;gap:3px;border-radius:12px;overflow:hidden;margin:6px 0 12px;font-weight:700;font-size:13px;text-align:center}
+.tr-time span{background:var(--honey);color:var(--on-honey);padding:8px 2px;min-width:0}.tr-time .mid{background:var(--sunk);color:var(--muted);min-width:22px}.tr-time .end{background:var(--blue);color:var(--on-solid)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.tr-time small{font-family:var(--f-num);font-weight:500}
+.tr-box{display:grid;gap:4px;border-radius:12px;padding:12px 14px;background:var(--sunk);border-inline-start:4px solid var(--muted)}
+.tr-box.good{border-color:var(--good)}.tr-box.bad{border-color:var(--bad)}
+.tr-opts{display:grid;gap:8px}
+.tr-opt{min-height:56px;border:2px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 14px;font:inherit;font-size:16px;font-weight:700;text-align:start;color:var(--ink);cursor:pointer}
+.tr-opt:hover:not([disabled]){border-color:var(--honey)}.tr-opt.ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,var(--surface))}.tr-opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--surface))}
+.tr-opt[disabled]{cursor:default}
+.tr-result{text-align:center;justify-items:center}
+.tr-feed{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hdr));z-index:5;display:grid;gap:8px;border-radius:14px;padding:16px;background:var(--clock-bg);color:var(--clock-ink);min-height:96px;align-content:center}
+.tr-feed .chip{justify-self:start}.tr-feed.auto .chip{background:var(--honey);color:var(--on-honey)}.tr-feed.end .chip{background:var(--blue);color:var(--on-solid)}
+.tr-say{font-size:19px;font-weight:700;line-height:1.4;animation:trIn .35s ease}
+@keyframes trIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tr-say{animation:none}.tr-ring circle,.tr-bar i{transition:none}}
+.tr-res{width:100%;border-collapse:collapse;margin-top:6px}.tr-res th,.tr-res td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:start}.tr-res tr.bad td:first-child{color:var(--bad)}
+.tr-promo{display:flex;gap:12px;align-items:center;width:100%;margin-top:14px;text-align:start;font:inherit;color:var(--ink);cursor:pointer}.tr-promo:hover{border-color:var(--honey)}.tr-promo>span:last-child{display:grid;gap:2px}
+.tr-lesson .savebar .gap{display:flex;gap:8px;margin-inline-start:auto;flex-wrap:wrap}
 </style>
 
 <div class="app" id="app">
@@ -561,6 +602,7 @@ svg .he{font-family:var(--f-body)}
   <section class="view" id="v-crew" role="tabpanel" aria-labelledby="tab-crew" hidden></section>
   <section class="view" id="v-pit" role="tabpanel" aria-labelledby="tab-pit" hidden></section>
   <section class="view" id="v-mode" role="tabpanel" aria-labelledby="tab-mode" hidden></section>
+  <section class="view" id="v-train" role="tabpanel" aria-labelledby="tab-train" hidden></section>
 
   <section class="view" id="v-team" role="tabpanel" aria-labelledby="tab-team" hidden>
     <div class="panel">
@@ -3407,16 +3449,263 @@ const VIEW_INFO={
   mine:["ההיסטוריה שלי","כל מה ששמרת בתחרות הזאת. לחיצה על שורה פותחת אותה לעריכה."],
   pit:["סקאוטינג פיט","שואלים כל קבוצה בפיט על הרובוט שלה: הנעה, איסוף, ירי, אוטונומי וסוף המאץ׳. כל קבוצה משובצת לסקאוטר אחד."],
   mode:["מה עושים היום?","בוחרים פעם אחת, ואפשר להחליף בכל רגע בלשונית ״החלפה״. הרשומות נשמרות בשני המצבים."],
-  profile:["הפרופיל שלי","הרמה שלך, התגים שאספת וטבלת הסקאוטרים של הצוות."]
+  profile:["הפרופיל שלי","הרמה שלך, התגים שאספת וטבלת הסקאוטרים של הצוות."],
+  train:["הכשרה","לומדים מה כל כפתור ושאלה אומרים, מתרגלים מאץ׳ מדומה, ועוברים מבחן קצר בסוף כל מסלול."]
 };
+/* ── הכשרה: שיעורים, תרגול מאץ׳ חי, מבחן ותעודה. הכול נשמר רק בטלפון (bbz-train) ולא נשלח לענן ── */
+const TRAIN_TRACKS=[
+  {k:"game",ic:"🐝",t:"המשחק בשתי דקות",d:"מה קורה בזירה, ממה מורכב הניקוד ומה הופך רובוט לטוב.",
+   lessons:[
+    {id:"g-clock",ic:"⏱️",t:"איך בנוי מאץ׳",body:`<p>מאץ׳ נמשך <b>2:38</b>. שתי בריתות, אדומה וכחולה, ובכל אחת שני רובוטים.</p>
+      <div class="tr-time"><span style="flex:30">אוטונומי<br><small>30 שניות</small></span><span class="mid" style="flex:8"><span class="vh">מעבר</span><br><small>8</small></span><span style="flex:60">שליטה ידנית<br><small>60 שניות</small></span><span class="end" style="flex:60">הדקה האחרונה<br><small>60 שניות</small></span></div>
+      <p>באוטונומי הרובוט נוסע לבד, לפי תוכנית. אחרי מעבר של 8 שניות (הפס האפור) הנהגים לוקחים שליטה. בדקה האחרונה מותר להכניס נקטר לפרח, ובסוף חונים.</p>`,
+     tips:["השעון בטופס צובע את השלב הנוכחי במילה ״עכשיו״, כך שתמיד ברור איפה אתם."],why:"הזמן של כל לחיצה נשמר, וממנו מחשבים כמה מהר הרובוט עושה מחזור."},
+    {id:"g-balls",ic:"🟡",t:"פולן ונקטר",body:`<p>יש שני סוגי כדורים:</p>
+      <ul class="notes"><li><b>פולן</b> – הכדורים הרגילים, מפוזרים בזירה. אוספים ויורים אותם לתא של הכוורת.</li>
+      <li><b>נקטר</b> – כדורים בצבע הברית. השחקן האנושי מכניס אותם לזירה דרך אזור הטעינה: אחד בכל היפוך של הכוורת שלנו, וכל מה שנשאר כשנותרה דקה.</li></ul>
+      <p>נקטר נכנס לפרח <b>רק בדקה האחרונה</b>. קודם לכן זו עבירה חמורה על כל כדור.</p>`,
+     tips:["בפיט, השאלה ״אתם יכולים לירות גם נקטר, או רק פולן?״ היא הכי חשובה, ומסומנת ⭐."],why:"רובוט שיורה רק פולן לא יכול לעזור לנו בפרח בסוף המאץ׳."},
+    {id:"g-hive",ic:"🍯",t:"התא והיפוך הכוורת",body:`<p>לכל ברית כוורת עם <b>תא</b>. יורים לתוכו כדורים, וכשמצטברים מספיק – <b>הכוורת מתהפכת</b>.</p>
+      <ul class="notes"><li>כל היפוך שווה <b>20 נקודות</b> – הפעולה הכי שווה במשחק.</li>
+      <li>כדור שנשאר בתא בסוף המאץ׳ שווה 2.</li>
+      <li>בכל היפוך השחקן האנושי מקבל נקטר להכניס.</li></ul>`,
+     tips:["ארבעה היפוכים של הברית במאץ׳ נותנים נקודת דירוג, ושבעה נותנים עוד אחת."],why:"היפוכים מכריעים מאצ׳ים, ולכן רוב הטופס סובב סביבם."},
+    {id:"g-flower",ic:"🌸",t:"הפרח, הגינה והחניה",body:`<ul class="notes"><li><b>פרח</b> – כדור בפרח שווה 2. נקטר תחתון של הרובוט שווה בונוס של 5 לכל פרח. פרח שהנקטר העליון בו שלנו – כל הכדורים בו נספרים לנו.</li>
+      <li><b>גינה</b> – כדור בגינה שווה 1.</li>
+      <li><b>יציאה מהקיר</b> באוטונומי – 3 נקודות. <b>חניה</b> בסוף האוטונומי – 5. <b>חניה באזור הטעינה</b> בסוף המאץ׳ – 5.</li></ul>
+      <p>אם היציאות והחניות של הברית מגיעות יחד ל־16 ומעלה, הברית מקבלת נקודת דירוג ״נחיל״.</p>`,
+     why:"נקודות קטנות כאלה מבדילות בין שתי בריתות שוות."},
+    {id:"g-fouls",ic:"🚩",t:"עבירות וכרטיסים",body:`<ul class="notes"><li><b>עבירה קלה</b> – 5 נקודות ליריב.</li><li><b>עבירה חמורה</b> – 20 נקודות ליריב.</li>
+      <li><b>כרטיס צהוב</b> נגרר למאצ׳ים הבאים. צהוב שני הופך לאדום – פסילה ואפס נקודות דירוג.</li></ul>
+      <p>עבירות נפוצות: הצמדה של יריב יותר משלוש שניות, נקטר בפרח לפני הדקה האחרונה, ואגירת כדורים – לעמוד חמש שניות על שלושה כדורים חופשיים.</p>`,
+     why:"שותף שעושה הרבה עבירות נותן ליריב נקודות. זה משפיע ישירות על בחירת הברית."}
+   ],
+   quiz:[
+    {q:"כמה נקודות שווה היפוך אחד של הכוורת?",a:["2","5","20","3"],c:2,why:"היפוך שווה 20 – הכי הרבה במשחק."},
+    {q:"מתי מותר להכניס נקטר לפרח?",a:["כל המאץ׳","רק באוטונומי","רק בדקה האחרונה","אף פעם"],c:2,why:"לפני הדקה האחרונה זו עבירה חמורה על כל כדור."},
+    {q:"כמה זמן נמשך האוטונומי?",a:["15 שניות","30 שניות","שתי דקות","דקה"],c:1,why:"30 שניות, ואחריהן מעבר של 8."},
+    {q:"עבירה חמורה של היריב נותנת לנו…",a:["5 נקודות","20 נקודות","כרטיס","כלום"],c:1,why:"קלה – 5, חמורה – 20, תמיד לברית השנייה."},
+    {q:"איך נכנס נקטר לזירה?",a:["הוא מתחיל על הרצפה","השחקן האנושי מכניס אותו דרך אזור הטעינה","הרובוט מייצר אותו","הוא נופל מהכוורת"],c:1,why:"אחד בכל היפוך, וכל השאר כשנותרה דקה."}
+   ]},
+  {k:"match",ic:"⚡",t:"סקאוטינג מאצ׳ים",d:"כל כפתור בטופס המאץ׳: מתי לוחצים, ומה הטעויות הנפוצות.",
+   lessons:[
+    {id:"m-start",ic:"🎯",t:"לפני שהמאץ׳ מתחיל",body:`<ul class="notes"><li>בלשונית <b>המאץ׳ שלי</b> מופיעה הקבוצה שלך. לוחצים ״להתחיל לסקר״, והמאץ׳, הקבוצה והברית מתמלאים לבד.</li>
+      <li>מסמנים <b>עמדת פתיחה</b>: ליד אזור הטעינה, באמצע או רחוק ממנו.</li>
+      <li>לוחצים <b>הפעלת שעון</b> ברגע שהשופט מתחיל. פספסתם? ״הידני התחיל״ כשהנהגים לוקחים שליטה.</li>
+      <li>הרובוט לא עלה לזירה? <b>לא הגיע למאץ׳</b>, ושומרים. אפשר עדיין לכתוב הערה.</li></ul>`,
+     miss:["עוקבים אחרי הרובוט הלא נכון. מסתכלים על מספר הקבוצה על הפגוש לפני ההתחלה.","שוכחים להפעיל את השעון – ואז אין זמני מחזור."],why:"רשומה אחת לכל רובוט בכל מאץ׳. בלי השעון אנחנו לא יודעים כמה הוא מהיר."},
+    {id:"m-auto",ic:"🤖",t:"אוטונומי",body:`<ul class="notes"><li>הכפתור «LEAVE» – הרובוט יצא מהקיר שממנו התחיל.</li><li><b>חניה</b> – עמד באזור החניה כשהאוטונומי נגמר.</li>
+      <li><b>כדורים שלו שנכנסו לתא</b> – רק כדורים של הרובוט שלך.</li>
+      <li><b>כמה פעמים הכוורת של הברית שלו התהפכה</b> – כל היפוך של הכוורת של הברית, לא משנה של מי הכדור.</li></ul>`,
+     miss:["סופרים כדור של השותף כ״כדור שלו״.","לא סופרים היפוך כי ״הכדור לא היה שלו״ – את ההיפוכים סופרים תמיד."],why:"המערכת מחלקת את ההיפוכים בין הרובוטים לפי מי הכניס כמה כדורים. לכן צריך את שני המספרים."},
+    {id:"m-tele",ic:"🎮",t:"שליטה ידנית",body:`<ul class="notes"><li><b>כדורים שלו שנכנסו לתא</b> (בפס הלחיצות: ״פגע״) – לוחצים על כל כדור שלו שנכנס, גם בדקה האחרונה.</li><li><b>יריות שהחטיאו</b> – כל ירייה שלו שלא נכנסה. מזה מחושב הדיוק.</li>
+      <li><b>כמה פעמים הכוורת של הברית שלו התהפכה</b> (בפס הלחיצות: ״התהפכה״) – כל היפוך של הכוורת של הברית.</li><li><b>ירה גם נקטר לכוורת</b> – ראיתם אותו יורה נקטר, לא רק פולן.</li>
+      <li><b>יריב חסם אותו</b> – מישהו הפריע לו ממש לעבוד.</li></ul>`,
+     tips:["לוחצים בזמן אמת, לא בסוף. כל לחיצה נשמרת עם הזמן שלה."],miss:["ממלאים הכול בסוף מהזיכרון – הזמנים נהרסים והמספרים לא מדויקים."],why:"מהפגיעות וההחטאות יוצאים דיוק וזמן מחזור – שני המספרים הכי חשובים בבחירת ברית."},
+    {id:"m-end",ic:"🌸",t:"הדקה האחרונה והסוף",body:`<p>סופרים <b>רק מה שהרובוט שלך הכניס</b>, חוץ משדה אחד:</p>
+      <ul class="notes"><li><b>פרחים שהנקטר שלו למעלה</b> – בפרחים האלה סופרים את <b>כל</b> הכדורים, גם של אחרים.</li>
+      <li><b>נקטר שהוא הניח בפרחים</b>, <b>נקטר תחתון שלו</b>, <b>כדורים שלו בגינה</b>.</li>
+      <li><b>כדורים שלו שנשארו בתא</b> – ממלאים בסוף, לפי מה שנשאר. כדור שהוא יורה לתא בדקה האחרונה נספר בזמן אמת בפגיעות, כמו בשליטה הידנית.</li>
+      <li><b>חנה באזור הטעינה בסוף המאץ׳</b>.</li><li><b>הוא חסם יריבים</b> – לא, קצת, או רוב המאץ׳.</li></ul>`,
+     miss:["סופרים את כל הפרח גם כשהנקטר העליון לא שלו."],why:"הדקה האחרונה מכריעה הרבה מאצ׳ים, ושם הבדלים קטנים בין רובוטים."},
+    {id:"m-quality",ic:"📝",t:"התנהגות, תגיות והערות",body:`<ul class="notes"><li><b>עבירות קלות וחמורות</b>, ו<b>כרטיס</b> אם השופט הראה.</li>
+      <li><b>רובוט מת או תקוע</b>, <b>איבד תקשורת לזמן מה</b>.</li><li><b>איכות נהיגה</b> – כוכבים, מ־1 עד 5.</li>
+      <li><b>תגיות</b> – לחיצה מסמנת: מצמיד, חוסם נתיב, מתנגש בשותף, מפיל כדורים ועוד.</li>
+      <li><b>הערות</b> – משפט שאי אפשר לסמן בכפתור: ״נתקע כל פעם ליד הפרח השמאלי״.</li></ul>`,
+     tips:["עשר הערות של לפחות משפט נותנות את התג ״עין חדה״."],miss:["הערה ״טוב״ או ״רע״ – לא אומרת לנו כלום."],why:"התגיות עוברות לסימולטור ומלמדות את הבוט איך הקבוצה הזו משחקת."},
+    {id:"m-save",ic:"💾",t:"שמירה, עריכה ובלי רשת",body:`<ul class="notes"><li>שומרים אחרי שהמאץ׳ נגמר. לחיצה לפני הסוף מבקשת אישור.</li>
+      <li>אין קליטה? שומרים בכל זאת. הרשומה נשמרת בטלפון ונשלחת לבד כשהרשת חוזרת.</li>
+      <li>טעיתם? ״עריכת האחרון״ בלשונית המאץ׳ שלי, או ההיסטוריה שלי.</li>
+      <li>לא לסגור את הדף ולא לרענן כשיש רשומות שממתינות לשליחה.</li></ul>`,
+     why:"רשומה שלא נשלחה לא קיימת אצל המנהל."}
+   ],
+   quiz:[
+    {q:"השותף של הרובוט שלך הכניס כדור, והכוורת התהפכה. מה לוחצים?",a:["כלום","פגע","התהפכה","פגע וגם התהפכה"],c:2,why:"ההיפוך נספר תמיד. הכדור לא שלו, אז אין ״פגע״."},
+    {q:"הרובוט שלך ירה ופספס. מה לוחצים?",a:["יריות שהחטיאו","כלום","פגע","עבירה קלה"],c:0,why:"מההחטאות והפגיעות מחשבים את הדיוק."},
+    {q:"הרובוט לא עלה לזירה בכלל. מה עושים?",a:["לא שומרים","״לא הגיע למאץ׳״ ושומרים","ממלאים אפסים","מחכים למאץ׳ הבא"],c:1,why:"כך המנהל יודע שהמאץ׳ מכוסה, ושהרובוט לא הגיע."},
+    {q:"בפרח שהנקטר העליון בו של הרובוט שלך יש 6 כדורים, רק 2 שלו. מה רושמים בשדה של הפרחים?",a:["2","6","0","8"],c:1,why:"בפרחים שהנקטר שלו למעלה סופרים את כל הכדורים."},
+    {q:"פספסתם את תחילת המאץ׳. מה לוחצים?",a:["הפעלת שעון מתי שנזכרים","״הידני התחיל״ כשהנהגים לוקחים שליטה","לא משתמשים בשעון","נקה"],c:1,why:"השעון מסתנכרן לתחילת השליטה הידנית, והזמנים נשארים נכונים."},
+    {q:"אין קליטה ביציע. מה עושים עם הרשומה?",a:["מחכים לרשת","שומרים – היא תישלח לבד","מצלמים מסך","שולחים בהודעה"],c:1,why:"הרשומה נשמרת בטלפון ונשלחת כשהרשת חוזרת."}
+   ]},
+  {k:"pit",ic:"🔧",t:"סקאוטינג פיט",d:"איך מנהלים שיחה בפיט, ומה כל שאלה בטופס אומרת לנו.",
+   lessons:[
+    {id:"p-talk",ic:"👋",t:"איך פותחים שיחה",body:`<ul class="notes"><li>פותחים: ״היי! אנחנו מאפולו 9662. יש לכם שתי דקות לכמה שאלות על הרובוט?״</li>
+      <li>הם עסוקים או שאין אף אחד? ״הקבוצה לא בפיט?״ – והקבוצה חוזרת לרשימה שלך אחר כך.</li>
+      <li>מצלמים את הרובוט – תמונה אחת שווה הרבה שאלות.</li><li>מסיימים ב״תודה ובהצלחה!״ – ושומרים.</li></ul>`,
+     tips:["מדברים אליהם בגוף שני, כמו בטופס. זו שיחה, לא חקירה."],miss:["מקריאים את הטופס בלי להסתכל עליהם.","מפריעים לקבוצה שמתקנת רובוט רגע לפני מאץ׳."],why:"קבוצה שנהנתה מהשיחה תספר יותר, ואולי תרצה להיות בברית איתנו."},
+    {id:"p-see",ic:"👀",t:"מה רואים ומה שואלים",body:`<p>ליד חלק מהשאלות יש <b>👀 אפשר לראות</b>: הנעה, מספר יורים, צריח, צד איסוף, והאם הם מגיעים לפתח העליון של הפרח. מסתכלים על הרובוט ומסמנים בלי לשאול.</p>
+      <p>שאלה שלא שאלתם – משאירים ריקה. בשאלות כן ולא יש גם <b>לא ידוע</b>.</p>`,
+     miss:["מסמנים ״לא״ כשבעצם לא שאלנו. ״לא״ אומר שהם אמרו לא."],why:"ריק אומר ״לא יודעים״, ו״לא״ אומר ״הם אמרו שלא״. אלה שני דברים שונים לגמרי בבחירת ברית."},
+    {id:"p-key",ic:"⭐",t:"השאלות הכי חשובות",body:`<ul class="notes"><li><b>״אתם יכולים לירות גם נקטר, או רק פולן?״</b> – הכי חשובה, מסומנת ⭐.</li>
+      <li><b>איזו הנעה יש לכם?</b>, <b>כמה יורים?</b>, <b>מאיפה אתם אוספים?</b>, <b>כמה כדורים הרובוט מחזיק בבת אחת?</b></li>
+      <li><b>אוטונומי</b>: מאיזו עמדה אתם מתחילים, יוצאים מהקיר, חונים, כמה כדורים, כמה היפוכים, ואם אתם משנים לפי השותף.</li>
+      <li><b>סוף המאץ׳</b>: חונים? מכניסים נקטר בדקה האחרונה? מגיעים לפתח העליון של הפרח?</li>
+      <li><b>״מה הכי נשבר, נתקע או עוד לא עובד לכם?״</b> – תשובה כנה כאן שווה זהב.</li></ul>`,
+     why:"חלק מהשאלות הן חובה. בלעדיהן הרשומה נשמרת כ״חלקית״, והמנהל יודע שצריך לחזור לקבוצה."},
+    {id:"p-auto",ic:"🪄",t:"שאלות שנעלמות לבד",body:`<p>חלק מהתשובות מעלימות שאלות שכבר לא רלוונטיות, ומה שנעלם לא נשמר:</p>
+      <ul class="notes"><li>בלי יורה → נעלמות שאלות הירי וההיפוכים באוטונומי.</li><li>לא יוצאים מהקיר → נעלמת החניה באוטונומי.</li>
+      <li>0 כדורים באוטונומי → נעלמים ההיפוכים באוטונומי.</li><li>רק פולן → נעלם הנקטר בדקה האחרונה.</li></ul>`,
+     tips:["אם שאלה נעלמה – זה בכוונה. עוברים הלאה."],why:"פחות שאלות מיותרות, אותו מידע."},
+    {id:"p-more",ic:"➕",t:"עוד שאלות והערות",body:`<p>מתחת לטופס יש <b>עוד שאלות</b> – לפתוח רק אם יש להם זמן: מאיזה צד אוספים, כמה תוכניות אוטונומי, יורים תוך כדי נסיעה, מכוונים לבד עם מצלמה.</p>
+      <p>בהערות אפשר לשאול ״במה אתם הכי גאים ברובוט?״ – לפעמים זה מגלה את מה שהכי חשוב.</p>`,
+     why:"המנהל רואה את כל מה שכל הסקאוטרים כתבו על הקבוצה במקום אחד."}
+   ],
+   quiz:[
+    {q:"איזו שאלה מסומנת ⭐ כהכי חשובה?",a:["איזו הנעה יש לכם?","אתם יכולים לירות גם נקטר, או רק פולן?","מה שם הקבוצה?","כמה מהר הרובוט?"],c:1,why:"היא קובעת אם הרובוט יכול לעזור בפרח בסוף."},
+    {q:"לא שאלתם אם הם חונים בסוף. מה מסמנים?",a:["לא","כן","לא ידוע, או משאירים ריק","מנחשים"],c:2,why:"״לא״ אומר שהם אמרו לא. מה שלא שאלנו נשאר ריק."},
+    {q:"מה אומר 👀 ליד שאלה?",a:["שאלה חובה","אפשר לראות ברובוט בלי לשאול","שאלה סודית","צריך תמונה"],c:1,why:"מסתכלים ומסמנים, וחוסכים זמן לשאלות אחרות."},
+    {q:"הקבוצה עסוקה בתיקון לפני מאץ׳. מה עושים?",a:["מחכים לידם","״הקבוצה לא בפיט?״ וחוזרים אחר כך","ממלאים לבד","מוותרים עליה"],c:1,why:"היא חוזרת לרשימה שלך, ולא מפריעים להם ברגע לחוץ."},
+    {q:"סימנתם שאין להם יורה, ושאלות הירי נעלמו. מה עושים?",a:["מרעננים את הדף","זה בכוונה – ממשיכים","מדווחים על באג","מסמנים יורה אחד"],c:1,why:"שאלות שתלויות בתשובה נעלמות כדי לא לבלבל."}
+   ]}
+];
+/* תרגול מאץ׳: אירועים מסופרים, והסקאוטר לוחץ רק על מה ששייך לרובוט שלו */
+const TP_KEYS=[["leave","יצא מהקיר","tog"],["aHit","כדורים שלו לתא באוטונומי"],["aFlip","הכוורת התהפכה באוטונומי"],["hit","פגע (ידני)"],["miss","החטיא (ידני)"],["flip","הכוורת התהפכה (ידני)"],["garden","כדורים שלו בגינה"],["park","חנה בסוף","tog"]];
+const TP_EVENTS=[
+  {ph:"auto",s:"השופט מתחיל. הרובוט שלך, 90001, מתחיל ליד אזור הטעינה."},
+  {ph:"auto",s:"90001 נוסע קדימה ויוצא מהקיר.",d:{leave:1}},
+  {ph:"auto",s:"90001 יורה כדור – והוא נכנס לתא.",d:{aHit:1}},
+  {ph:"auto",s:"השותף שלו יורה שני כדורים לתא.",d:{}},
+  {ph:"auto",s:"90001 יורה עוד כדור – נכנס! הכוורת של הברית מתהפכת.",d:{aHit:1,aFlip:1}},
+  {ph:"trans",s:"האוטונומי נגמר. מעבר לשליטה ידנית."},
+  {ph:"tele",s:"90001 יורה – הכדור פוגע בשפה ונופל החוצה.",d:{miss:1}},
+  {ph:"tele",s:"רובוט של היריב מכניס כדור לכוורת שלו.",d:{}},
+  {ph:"tele",s:"90001 יורה שלושה כדורים ברצף. שניים נכנסים, אחד מחטיא.",d:{hit:2,miss:1}},
+  {ph:"tele",s:"השותף מכניס כדור, והכוורת של הברית מתהפכת.",d:{flip:1}},
+  {ph:"tele",s:"90001 נתקע לרגע ליד הפרח, ומשתחרר.",d:{}},
+  {ph:"end",s:"הדקה האחרונה. 90001 מפיל שני כדורים לגינה.",d:{garden:2}},
+  {ph:"end",s:"90001 יורה כדור לתא – נכנס, והכוורת מתהפכת שוב!",d:{hit:1,flip:1}},
+  {ph:"end",s:"השותף חונה באזור הטעינה.",d:{}},
+  {ph:"end",s:"90001 חונה באזור הטעינה רגע לפני הסוף.",d:{park:1}},
+  {ph:"done",s:"המאץ׳ נגמר! בודקים מה ספרת."}
+];
+const TP_PH={auto:"אוטונומי",trans:"מעבר",tele:"שליטה ידנית",end:"הדקה האחרונה",done:"הסוף"};
+const TP_WHY={leave:"יצא מהקיר באוטונומי.",aHit:"שני כדורים שלו נכנסו באוטונומי. הכדורים של השותף לא נספרים.",aFlip:"היפוך אחד באוטונומי.",
+  hit:"שלוש פגיעות בידני: שתיים ברצף ועוד אחת בדקה האחרונה.",miss:"שתי החטאות: הכדור שנפל מהשפה, והשלישי מהרצף.",
+  flip:"שני היפוכים בידני – גם זה של השותף נספר.",garden:"שני כדורים בגינה.",park:"חנה באזור הטעינה בסוף."};
+let TR={view:"home",track:null,lesson:0,quiz:null,tp:null};
+let tpTimer=null;
+/* אחרי מעבר מסך: המיקוד לכותרת, ובחזרה הביתה – לכרטיס של המסלול */
+function trFocus(){requestAnimationFrame(()=>{const el=$("v-train");if(!el)return;const n=TR.view==="home"?el.querySelector(`[data-trcard="${TR.track}"] .btn.pri`)||el.querySelector(".tr-title"):el.querySelector(".tr-h")||el.querySelector(".tr-feed");n?.focus?.({preventScroll:true});});}
+/* לכל סקאוטר בנפרד, כי טלפון אחד יכול לשמש כמה סקאוטרים */
+const trKey=()=>"bbz-train:"+(S.me||"anon");
+const trStore=()=>{const s=LS.get(trKey(),null);if(!s||typeof s!=="object")return {done:[],quiz:{},tp:0};
+  const quiz={};if(s.quiz&&typeof s.quiz==="object")for(const t of TRAIN_TRACKS){const v=+s.quiz[t.k];if(v>0&&v<=1)quiz[t.k]=v;}
+  return {done:Array.isArray(s.done)?s.done.filter(x=>typeof x==="string"):[],quiz,tp:Math.min(1,Math.max(0,+s.tp||0))};};
+const trSave=s=>LS.set(trKey(),s);
+const trLessonsAll=()=>TRAIN_TRACKS.flatMap(t=>t.lessons.map(l=>l.id));
+function trProgress(){const s=trStore();const all=trLessonsAll();const les=all.filter(id=>s.done.includes(id)).length;
+  const qz=TRAIN_TRACKS.filter(t=>(s.quiz[t.k]||0)>=0.8).length;const tp=s.tp>=0.8?1:0;
+  return {les,lesN:all.length,qz,qzN:TRAIN_TRACKS.length,tp,pct:Math.round((les+qz*2+tp*2)/(all.length+TRAIN_TRACKS.length*2+2)*100),s};}
+function trTrackPct(t,s){const d=t.lessons.filter(l=>s.done.includes(l.id)).length;return {d,n:t.lessons.length,q:s.quiz[t.k]};}
+function renderTrain(){const el=$("v-train");if(!el)return;
+  /* חזרה ללשונית באמצע תרגול: השעון נעצר כשיצאו, אז ממשיכים מעצירה */
+  if(el.childElementCount){if(TR.view==="tp"&&TR.tp&&TR.tp.score==null&&!tpTimer&&!TR.tp.paused){TR.tp.paused=true;tpLive();}
+    else if(TR.view==="home"&&el.dataset.who!==trWho())drawTrain();return;}
+  drawTrain();}
+const trWho=()=>(S.me||"")+"|"+(S.me?scoutName(S.me):"");
+function trRing(p){const r=26,c=2*Math.PI*r;return `<svg class="tr-ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="${r}" fill="none" stroke="var(--sunk)" stroke-width="8"/><circle cx="32" cy="32" r="${r}" fill="none" stroke="var(--honey)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c*(1-p/100)}" transform="rotate(-90 32 32)"/><text x="32" y="37" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">${p}%</text></svg>`;}
+function drawTrain(){
+  const el=$("v-train");if(!el)return;el.dataset.who=trWho();
+  const P=trProgress(),s=P.s;
+  if(TR.view==="lesson"){const t=TRAIN_TRACKS.find(x=>x.k===TR.track);const l=t.lessons[TR.lesson];const done=s.done.includes(l.id);
+    el.innerHTML=`<div class="panel tr-lesson"><div class="tr-crumb"><button type="button" class="btn" data-trhome="1">→ להכשרה</button><span class="flat">${esc(t.t)} · שיעור ${TR.lesson+1} מתוך ${t.lessons.length}</span></div>
+      <div class="tr-steps" aria-hidden="true">${t.lessons.map((x,i)=>`<i class="${s.done.includes(x.id)?"on":""}${i===TR.lesson?" cur":""}"></i>`).join("")}</div>
+      <h2 class="tr-h" tabindex="-1"><span class="tr-ic" aria-hidden="true">${l.ic}</span>${esc(l.t)}</h2>
+      <div class="tr-body">${l.body}</div>
+      ${l.tips?.length?`<div class="tr-box good"><b>💡 טיפ</b>${l.tips.map(x=>`<div>${esc(x)}</div>`).join("")}</div>`:""}
+      ${l.miss?.length?`<div class="tr-box bad"><b>⚠️ טעויות נפוצות</b>${l.miss.map(x=>`<div>${esc(x)}</div>`).join("")}</div>`:""}
+      ${l.why?`<div class="tr-box"><b>🎯 למה זה חשוב לנו</b><div>${esc(l.why)}</div></div>`:""}
+      <div class="savebar"><span class="msg">${done?"✓ סיימת את השיעור הזה":""}</span><div class="gap">
+        ${TR.lesson>0?`<button type="button" class="btn" data-trles="${TR.lesson-1}">הקודם</button>`:""}
+        <button type="button" class="btn pri big" data-trnext="1">${TR.lesson<t.lessons.length-1?"הבנתי, הלאה":"הבנתי, למבחן"}</button></div></div></div>`;
+    return;}
+  if(TR.view==="quiz"){const t=TRAIN_TRACKS.find(x=>x.k===TR.track);const Q=TR.quiz;const n=t.quiz.length;
+    if(Q.i>=n){const sc=Q.right/n;const pass=sc>=0.8;
+      el.innerHTML=`<div class="panel tr-lesson tr-result"><div class="tr-big" aria-hidden="true">${pass?"🏆":"💪"}</div><h2 class="tr-h" tabindex="-1" style="justify-content:center">${pass?"עברת!":"כמעט"}</h2>
+        <p style="text-align:center"><b class="num">${Q.right}</b> מתוך <b class="num">${n}</b> נכונות. ${pass?"המסלול הזה מאחוריך.":"צריך 80% כדי לעבור. אפשר לחזור על השיעורים ולנסות שוב."}</p>
+        <div class="gap" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button type="button" class="btn" data-trquiz="${t.k}">שוב</button><button type="button" class="btn pri" data-trhome="1">להכשרה</button></div></div>`;return;}
+    const q=t.quiz[Q.i];const ans=Q.ans;
+    el.innerHTML=`<div class="panel tr-lesson"><div class="tr-crumb"><button type="button" class="btn" data-trhome="1">→ להכשרה</button><span class="flat">מבחן ${esc(t.t)} · שאלה ${Q.i+1} מתוך ${n}</span></div>
+      <div class="tr-steps" aria-hidden="true">${t.quiz.map((x,i)=>`<i class="${i<Q.i?"on":""}${i===Q.i?" cur":""}"></i>`).join("")}</div>
+      <h2 class="tr-h" tabindex="-1">${esc(q.q)}</h2>
+      <div class="tr-opts" role="group" aria-label="תשובות">${q.a.map((a,i)=>{const cls=ans==null?"":i===q.c?" ok":i===ans?" no":"";return `<button type="button" class="tr-opt${cls}" data-tropt="${i}" ${ans!=null?"disabled":""}>${esc(a)}</button>`;}).join("")}</div>
+      ${ans!=null?`<div class="tr-box ${ans===q.c?"good":"bad"}" role="status"><b>${ans===q.c?"✓ נכון!":"✗ לא בדיוק"}</b><div>${esc(q.why)}</div></div>
+        <div class="savebar"><span class="msg"></span><button type="button" class="btn pri big" data-trqnext="1">${Q.i<n-1?"לשאלה הבאה":"לתוצאה"}</button></div>`:""}</div>`;
+    return;}
+  if(TR.view==="tp"){el.innerHTML=tpHTML();return;}
+  /* מסך הבית של ההכשרה */
+  const name=S.me?scoutName(S.me).replace(" (אתה)",""):"";
+  const allDone=P.les===P.lesN&&P.qz===P.qzN&&P.tp;
+  el.innerHTML=`<div class="panel tr-hero"><div class="tr-hero-in">${trRing(P.pct)}<div><h2 class="tr-title" tabindex="-1">אקדמיית הסקאוטינג</h2>
+      <div class="flat">${P.les} מתוך ${P.lesN} שיעורים · ${P.qz} מתוך ${P.qzN} מבחנים${P.tp?" · התרגול עבר":""}</div>
+      <div class="flat" style="margin-top:4px">שיעורים קצרים, תרגול מאץ׳ חי ומבחן בסוף כל מסלול. אפשר לחזור לכל שיעור מתי שרוצים.</div></div></div></div>
+    ${allDone?`<div class="panel tr-cert"><div class="tr-big" aria-hidden="true">🎓</div><div><div class="flat">תעודת סקאוטר מוסמך · אפולו 9662</div><b class="tr-title" tabindex="-1">${esc(name||"סקאוטר")}</b><div class="flat">סיים את כל השיעורים, שלושת המבחנים ותרגול המאץ׳.</div></div></div>`:""}
+    <div class="tr-grid">${TRAIN_TRACKS.map(t=>{const p=trTrackPct(t,s);const q=p.q;const passed=q>=0.8;return `<div class="panel tr-card" data-trcard="${t.k}"><div class="tr-card-h"><span class="tr-ic" aria-hidden="true">${t.ic}</span><div><b>${esc(t.t)}</b><div class="flat">${esc(t.d)}</div></div></div>
+      <div class="tr-bar" aria-label="${p.d} מתוך ${p.n} שיעורים"><i style="width:${p.d/p.n*100}%"></i></div>
+      <ol class="tr-list">${t.lessons.map((l,i)=>`<li><button type="button" data-trles="${i}" data-trk="${t.k}" class="${s.done.includes(l.id)?"on":""}"><span aria-hidden="true">${s.done.includes(l.id)?"✓":l.ic}</span>${esc(l.t)}</button></li>`).join("")}</ol>
+      <div class="tr-card-f"><button type="button" class="btn pri" data-trles="${Math.max(0,t.lessons.findIndex(l=>!s.done.includes(l.id)))}" data-trk="${t.k}">${p.d===0?"להתחיל":p.d===p.n?"לחזור":"להמשיך"}</button>
+        <button type="button" class="btn" data-trquiz="${t.k}">מבחן${q!=null?` · <span class="chip ${passed?"good":"warn"}">${Math.round(q*100)}%</span>`:""}</button></div></div>`;}).join("")}
+      <div class="panel tr-card tr-play"><div class="tr-card-h"><span class="tr-ic" aria-hidden="true">🏟️</span><div><b>תרגול מאץ׳ חי</b><div class="flat">מאץ׳ מדומה: האירועים מופיעים אחד אחרי השני, ואתם לוחצים רק על מה ששייך לרובוט שלכם. בסוף רואים מה פספסתם.</div></div></div>
+        <div class="tr-card-f"><button type="button" class="btn pri" data-trtp="1">${s.tp?"עוד פעם":"להתחיל תרגול"}</button>${s.tp?`<span class="chip ${s.tp>=0.8?"good":"warn"}">הכי טוב: ${Math.round(s.tp*100)}%</span>`:""}</div></div>
+    </div>`;
+}
+function tpHTML(){const T=TR.tp;const ev=TP_EVENTS[Math.min(T.i,TP_EVENTS.length-1)];const fin=T.i>=TP_EVENTS.length-1;
+  if(fin&&T.score==null){const exp={};for(const e of TP_EVENTS)for(const[k,v]of Object.entries(e.d||{}))exp[k]=(exp[k]||0)+v;
+    let ok=0;T.rows=TP_KEYS.map(([k,l])=>{const want=exp[k]||0,got=T.c[k]||0;if(want===got)ok++;return {k,l,want,got};});T.score=ok/TP_KEYS.length;
+    const s=trStore();if(T.score>(s.tp||0)){s.tp=T.score;trSave(s);}clearInterval(tpTimer);tpTimer=null;}
+  const ctr=TP_KEYS.map(([k,l,ty])=>ty==="tog"?`<button type="button" class="tog" data-tpt="${k}" aria-pressed="${!!T.c[k]}" ${fin?"disabled":""}>${l} <span class="sw"></span></button>`
+    :`<div class="ctr"><span class="lbl">${l}</span><div class="w"><button type="button" data-tpk="${k}" data-d="-1" aria-label="פחות" ${fin?"disabled":""}>−</button><output>${T.c[k]||0}</output><button type="button" class="plus" data-tpk="${k}" data-d="1" aria-label="עוד" ${fin?"disabled":""}>+</button></div></div>`).join("");
+  return `<div class="panel tr-lesson"><div class="tr-crumb"><button type="button" class="btn" data-trhome="1">→ להכשרה</button><span class="flat">תרגול מאץ׳ חי · הרובוט שלך: 90001, ברית אדומה</span></div>
+    <div class="tr-steps" id="tpSteps" aria-hidden="true">${TP_EVENTS.map((x,i)=>`<i class="${i<T.i?"on":""}${i===T.i?" cur":""}"></i>`).join("")}</div>
+    <div class="tr-feed ${ev.ph}" id="tpFeed" tabindex="-1"><span class="chip" id="tpPh">${TP_PH[ev.ph]}</span><div class="tr-say" id="tpSay" role="status" aria-live="polite">${esc(ev.s)}</div></div>
+    ${fin?`<div class="tr-box ${T.score>=0.8?"good":"bad"}"><b>${T.score>=0.8?"🏆 מצוין!":"💪 עוד קצת תרגול"} · ${Math.round(T.score*100)}% נכון</b>
+      <table class="tr-res"><thead><tr><th>מה</th><th>ספרת</th><th>נכון</th></tr></thead><tbody>${T.rows.map(r=>`<tr class="${r.want===r.got?"":"bad"}"><td>${r.l}${r.want===r.got?"":`<div class="flat">${esc(TP_WHY[r.k])}</div>`}</td><td class="num">${r.got}</td><td class="num">${r.want} ${r.want===r.got?"✓":"✗"}</td></tr>`).join("")}</tbody></table></div>
+      <div class="savebar"><span class="msg"></span><div class="gap"><button type="button" class="btn" data-trhome="1">להכשרה</button><button type="button" class="btn pri big" data-trtp="1">עוד פעם</button></div></div>`
+    :`<div class="ctrs tr-ctrs">${ctr}</div>
+      <div class="savebar"><span class="msg flat" id="tpMsg">${T.paused?"עצור":"האירוע הבא בעוד רגע…"}</span><div class="gap"><button type="button" class="btn" data-tppause="1" id="tpPause">${T.paused?"להמשיך":"לעצור"}</button><button type="button" class="btn pri" data-tpnext="1">לאירוע הבא</button></div></div>`}</div>`;}
+/* עדכון במקום: רק האירוע, הפס, המספרים והמתגים. כך המיקוד והקורא מסך לא הולכים לאיבוד */
+function tpLive(){const T=TR.tp;if(!T||!$("tpSay"))return drawTrain();
+  if(T.i>=TP_EVENTS.length-1)return drawTrain();
+  const ev=TP_EVENTS[T.i];$("tpFeed").className="tr-feed "+ev.ph;$("tpPh").textContent=TP_PH[ev.ph];
+  if($("tpSay").dataset.i!==String(T.i)){const n=$("tpSay");n.dataset.i=T.i;n.textContent=ev.s;n.style.animation="none";void n.offsetWidth;n.style.animation="";}
+  [...$("tpSteps").children].forEach((x,i)=>x.className=(i<T.i?"on":"")+(i===T.i?" cur":""));
+  $("v-train").querySelectorAll("[data-tpt]").forEach(b=>b.setAttribute("aria-pressed",String(!!T.c[b.dataset.tpt])));
+  $("v-train").querySelectorAll(".ctr").forEach(c=>{const k=c.querySelector("[data-tpk]")?.dataset.tpk;if(k)c.querySelector("output").textContent=T.c[k]||0;});
+  $("tpMsg").textContent=T.paused?"עצור":"האירוע הבא בעוד רגע…";$("tpPause").textContent=T.paused?"להמשיך":"לעצור";}
+function tpStep(){if(!TR.tp||TR.view!=="tp"||S.tab!=="train"){clearInterval(tpTimer);tpTimer=null;return;}
+  if(TR.tp.paused)return;if(TR.tp.i<TP_EVENTS.length-1){TR.tp.i++;tpLive();}}
+function tpTick(){clearInterval(tpTimer);tpTimer=setInterval(tpStep,4500);}
+function tpStart(){TR.view="tp";TR.tp={i:0,c:{},paused:false,score:null};tpTick();drawTrain();}
+document.addEventListener("click",ev=>{
+  if(!ev.target.closest("#v-train"))return;
+  const b=ev.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.trhome){TR.view="home";clearInterval(tpTimer);tpTimer=null;drawTrain();window.scrollTo({top:0});trFocus();return;}
+  if(d.trles!=null){const ch=TR.view!=="lesson";if(d.trk)TR.track=d.trk;TR.view="lesson";TR.lesson=+d.trles;drawTrain();window.scrollTo({top:0});if(ch)trFocus();return;}
+  if(d.trnext){const t=TRAIN_TRACKS.find(x=>x.k===TR.track);const s=trStore();const id=t.lessons[TR.lesson].id;if(!s.done.includes(id)){s.done.push(id);trSave(s);}
+    if(TR.lesson<t.lessons.length-1)TR.lesson++;else{TR.view="quiz";TR.quiz={i:0,right:0,ans:null};}drawTrain();window.scrollTo({top:0});return;}
+  if(d.trquiz){TR.track=d.trquiz;TR.view="quiz";TR.quiz={i:0,right:0,ans:null};drawTrain();window.scrollTo({top:0});trFocus();return;}
+  if(d.tropt!=null&&TR.quiz&&TR.quiz.ans==null){const t=TRAIN_TRACKS.find(x=>x.k===TR.track);const a=+d.tropt;TR.quiz.ans=a;if(a===t.quiz[TR.quiz.i].c){TR.quiz.right++;buzz(30);}else buzz([60,40,60]);drawTrain();requestAnimationFrame(()=>$("v-train").querySelector("[data-trqnext]")?.focus({preventScroll:true}));return;}
+  if(d.trqnext&&TR.quiz){const t=TRAIN_TRACKS.find(x=>x.k===TR.track);TR.quiz.i++;TR.quiz.ans=null;trFocus();
+    if(TR.quiz.i>=t.quiz.length){const s=trStore();const sc=TR.quiz.right/t.quiz.length;if(sc>(s.quiz[t.k]||0)){s.quiz[t.k]=sc;trSave(s);}}drawTrain();return;}
+  if(d.trtp){tpStart();window.scrollTo({top:0});trFocus();return;}
+  if(!TR.tp)return;
+  if(d.tpk){const k=d.tpk;TR.tp.c[k]=Math.max(0,(TR.tp.c[k]||0)+(+d.d));buzz(15);tpLive();return;}
+  if(d.tpt){TR.tp.c[d.tpt]=TR.tp.c[d.tpt]?0:1;buzz(15);tpLive();return;}
+  if(d.tppause){TR.tp.paused=!TR.tp.paused;if(!TR.tp.paused)tpTick();tpLive();return;}
+  if(d.tpnext){if(TR.tp.i<TP_EVENTS.length-1)TR.tp.i++;if(!TR.tp.paused)tpTick();tpLive();return;}
+});
+/* ההכשרה מצוירת מחדש בכל לחיצה, אז מחזירים את המיקוד לכפתור המקביל (מקלדת וקורא מסך) */
+document.addEventListener("click",ev=>{const b=ev.target.closest("#v-train button");if(!b)return;
+  const sel=Object.entries(b.dataset).map(([k,v])=>`[data-${k.replace(/[A-Z]/g,m=>"-"+m.toLowerCase())}="${CSS.escape(v)}"]`).join("");
+  requestAnimationFrame(()=>{const n=sel&&$("v-train").querySelector("button"+sel+":not([disabled])");if(n&&n!==document.activeElement)n.focus({preventScroll:true});});},true);
 function tabsFor(){
-  if(isMgr())return [["board","סקירה כללית","סקירה"],["team","פרופיל קבוצה","קבוצה"],["quals","משחקי הדירוג","דירוג"],["play","בחירת ברית וגמר","גמר"],["crew","הסקאוטרים","צוות"],["pit","סקאוטינג פיט","פיט"],["entry","הזנת נתונים","הזנה"],["admin","הגדרות התחרות","הגדרות"]];
+  if(isMgr())return [["board","סקירה כללית","סקירה"],["team","פרופיל קבוצה","קבוצה"],["quals","משחקי הדירוג","דירוג"],["play","בחירת ברית וגמר","גמר"],["crew","הסקאוטרים","צוות"],["pit","סקאוטינג פיט","פיט"],["entry","הזנת נתונים","הזנה"],["admin","הגדרות התחרות","הגדרות"],["train","הכשרה","הכשרה"]];
   if(S.role&&(S.loaded||!db)&&!myProfile())return [["join","הרשמה","הרשמה"]];
   /* סקאוטר: מאצ׳ים או פיט, כל אחד עם הלשוניות שלו בלבד. באתר המצב נבחר במסך הכניסה */
   if(!S.mode){const m=LS.get("bbz-mode",null);if(m==="match"||m==="pit")S.mode=m;}
-  if(S.mode==="pit")return [["pit","סקאוטינג פיט","פיט"],["profile","הפרופיל שלי","פרופיל"],["mode","החלפה למאצ׳ים","החלפה"]];
-  if(S.mode==="match")return [["mission","המאץ׳ שלי","המאץ׳"],["entry","הזנת נתונים","הזנה"],["mine","ההיסטוריה שלי","היסטוריה"],["profile","הפרופיל שלי","פרופיל"],["mode","החלפה לפיט","החלפה"]];
-  return [["mode","מה עושים היום?","בחירה"]];
+  if(S.mode==="pit")return [["pit","סקאוטינג פיט","פיט"],["profile","הפרופיל שלי","פרופיל"],["mode","החלפה למאצ׳ים","החלפה"],["train","הכשרה","הכשרה"]];
+  if(S.mode==="match")return [["mission","המאץ׳ שלי","המאץ׳"],["entry","הזנת נתונים","הזנה"],["mine","ההיסטוריה שלי","היסטוריה"],["profile","הפרופיל שלי","פרופיל"],["mode","החלפה לפיט","החלפה"],["train","הכשרה","הכשרה"]];
+  return [["mode","מה עושים היום?","בחירה"],["train","הכשרה","הכשרה"]];
 }
 const MODES={match:["⚡","סקאוטינג מאצ׳ים","צופים במאצ׳ים ומזינים מה כל רובוט עשה: נקודות, ירי, הגנה וסוף המאץ׳."],
   pit:["🔧","סקאוטינג פיט","עוברים בפיט ושואלים את הקבוצות על הרובוט: הנעה, איסוף, ירי ואוטונומי."]};
@@ -3425,7 +3714,8 @@ function renderMode(){
   const pend=Object.keys(S.pending).length,pitPend=Object.keys(S.pitPending).length;
   $("v-mode").innerHTML=`<div class="modes">${Object.entries(MODES).map(([k,[ic,t,d]])=>`<button type="button" class="mode-card" data-mode="${k}" aria-pressed="${S.mode===k}">
     <span class="mi" aria-hidden="true">${ic}</span><b>${t}</b><span>${d}</span>${S.mode===k?'<span>המצב הנוכחי</span>':""}</button>`).join("")}</div>
-    ${pend||pitPend?`<div class="flat" style="margin-top:12px">${pend?pend+" רשומות מאצ׳ים":""}${pend&&pitPend?" ו־":""}${pitPend?pitPend+" רשומות פיט":""} עוד ממתינות לשליחה. הן יישלחו גם אם מחליפים מצב.</div>`:""}`;
+    ${pend||pitPend?`<div class="flat" style="margin-top:12px">${pend?pend+" רשומות מאצ׳ים":""}${pend&&pitPend?" ו־":""}${pitPend?pitPend+" רשומות פיט":""} עוד ממתינות לשליחה. הן יישלחו גם אם מחליפים מצב.</div>`:""}
+    <button type="button" class="panel tr-promo" data-go="train"><span class="tr-ic" aria-hidden="true">🎓</span><span><b>חדשים בסקאוטינג?</b><span class="flat">שיעורים קצרים, תרגול מאץ׳ מדומה ומבחן. ${trProgress().pct}% הושלמו</span></span></button>`;
 }
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-mode]");if(b&&MODES[b.dataset.mode])setMode(b.dataset.mode);});
 let lastTabsHtml="";
@@ -3439,7 +3729,7 @@ function renderTabs(){
     const sel=$("tabs").querySelector('[aria-selected="true"]');sel?.scrollIntoView({inline:"nearest",block:"nearest"});if(hadFocus)sel?.focus();}
   const waiting=!isMgr()&&db&&!S.loaded&&!myProfile();
   $("v-loading").hidden=!waiting;
-  for(const v of ["mission","board","entry","mine","team","quals","play","admin","join","profile","crew","pit","mode"])$("v-"+v).hidden=waiting||v!==S.tab;
+  for(const v of ["mission","board","entry","mine","team","quals","play","admin","join","profile","crew","pit","mode","train"])$("v-"+v).hidden=waiting||v!==S.tab;
   const vi=VIEW_INFO[S.tab];$("viewHead").hidden=waiting||!vi;if(vi){$("vhT").textContent=vi[0];$("vhD").textContent=vi[1];}
   $("roleTag").textContent=isMgr()?"מנהל":S.mode==="pit"?"סקאוטר · פיט":S.mode==="match"?"סקאוטר · מאצ׳ים":"סקאוטר";$("roleTag").className="role"+(isMgr()?"":" scout");
   $("eventName").textContent=S.control.event||"חדר הנתונים של התחרות";
@@ -3717,6 +4007,7 @@ function renderMission(){
       <li>בפרח: סופרים את כל הכדורים בפרחים שהנקטר העליון בהם של הרובוט שלך. בגינה ובתא – רק מה שהרובוט שלך הכניס.</li>
       <li>אין קליטה? לשמור בכל זאת. הרשומה נשמרת בטלפון ותישלח לבד כשהרשת תחזור.</li>
     </ul>
+    <button type="button" class="btn" data-go="train" style="margin-top:10px">🎓 להכשרה המלאה: כל כפתור בטופס, ותרגול מאץ׳</button>
     <div class="flat" style="margin-top:10px">שמרת עד עכשיו ${nm(Object.keys(mine).length)} רשומות${pendN?` · <span class="msg warn">${pendN} ממתינות לשליחה</span>`:""}</div>
   </div>`;
 }
@@ -4594,6 +4885,7 @@ function render(){
   else if(S.tab==="profile"){renderProfile();if(CLOUD()&&!$("profSignOut")){const d=document.createElement("div");d.className="panel";d.id="profSignOut";d.innerHTML=`<div class="ph"><h2>החשבון בטלפון הזה</h2><span class="hint">טלפון משותף? מתנתקים בסוף, כדי שהסקאוטר הבא ייכנס עם השם שלו</span></div><button class="btn" data-signout="1">להתנתק</button>`;$("v-profile").appendChild(d);}}
   else if(S.tab==="crew")renderCrew();
   else if(S.tab==="mode")renderMode();
+  else if(S.tab==="train")renderTrain();
   else if(S.tab==="pit"){if(!["pitNotes","pit-other","pitBreaks"].includes(ae)&&document.activeElement?.tagName!=="SELECT")renderPit();}
   else if(S.tab==="team"){if(ae!=="tName")renderTeam();}
   else if(S.tab==="quals"){renderQuals();renderAlly();}
