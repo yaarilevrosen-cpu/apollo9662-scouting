@@ -46,6 +46,7 @@ jobs:
           node tools/tests/v16.test.js app/index.html
           node tools/tests/v18.test.js app/index.html
           node tools/tests/v20.test.js app/index.html
+          node tools/tests/v22.test.js app/index.html
   build:
     needs: test
     runs-on: ubuntu-latest
