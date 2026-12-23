@@ -39,7 +39,7 @@
 | `drive` | `mecanum`, `tank`, `other` |
 | `speed` | `slow`, `mid`, `fast` |
 | `capacity` | 1–4 כדורים |
-| `intake_from` | רשימה: `flower`, `floor`, `human` |
+| `intake_from` | רשימה: `flower`, `floor`, `human`. לא נשאל מגרסה 23 (23.12.2026): `null` ברשומות חדשות |
 | `intake_side` | `front`, `back`, `side`, `both` (משני הצדדים, חדש ב־15.11.2026) |
 | `shooters` | 0, 1, 2 |
 | `shoot_balls` | `pollen` (רק פולן), `both` (פולן ונקטר), `nectar` (רק נקטר). חדש ב־14.11.2026, תוספת לגרסה 1. לא חובה בסכמה (קובץ ישן בלי השדה תקין). `null` גם כשהקבוצה ענתה "לא יודעים" |

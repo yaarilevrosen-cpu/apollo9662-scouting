@@ -35,7 +35,7 @@ async function page(browser,seed,vp){
   await s.click('#pitMore summary');await s.click('[data-p1="side"][data-v="front"]');
   ok(!(await s.$('[data-p1="speed"]'))&&!(await s.$('[data-p1="range"]'))&&!(await s.$('[data-pn="tipsAll"]'))&&!(await s.$('[data-pb="flipSide"]')),'scout: removed questions are gone (v16)');
   ok(await s.$('[data-pb="aLeave"]')&&await s.$('[data-pb="aPark"]')&&await s.$('[data-pn="aTips"]')&&await s.$('[data-pb="autoAdapt"]')&&await s.$('[data-pb="tPark"]')&&await s.$('[data-p1="role"]'),'scout: questions that help us are back (v17)');
-  await s.click('[data-pm="intake"][data-v="flower"]');await s.click('[data-pm="intake"][data-v="human"]');
+  await s.click('[data-pb="canFlower"][data-v="yes"]');
   await s.click('[data-pn="cap"] [data-pd="1"]');await s.click('[data-pn="cap"] [data-pd="1"]');
   await s.click('[data-pm="zones"][data-v="mid"]');
   await s.click('[data-pb="moving"][data-v="yes"]');await s.click('[data-pb="lift"][data-v="no"]');
@@ -46,7 +46,7 @@ async function page(browser,seed,vp){
   const st=await s.evaluate(()=>window.__STORE["entries/s1"]);
   const rec=st.pit&&st.pit.p90001;
   ok(rec&&rec.balls==="both"&&rec.set.includes('balls'),'scout: pollen/nectar answer saved');
-  ok(rec&&rec.drive==="mecanum"&&rec.side==="front"&&rec.cap===2&&rec.zones.join()==="mid"&&rec.intake.join()==="flower,human"&&rec.moving===true&&rec.lift===false&&rec.set.includes('lift')&&!rec.set.includes('aim')&&rec.notes==="גאים באוטונומי"&&rec.starts.join()==="A",'scout: record saved to own doc '+JSON.stringify(rec));
+  ok(rec&&rec.drive==="mecanum"&&rec.side==="front"&&rec.cap===2&&rec.zones.join()==="mid"&&rec.canFlower===true&&rec.set.includes("canFlower")&&rec.moving===true&&rec.lift===false&&rec.set.includes('lift')&&!rec.set.includes('aim')&&rec.notes==="גאים באוטונומי"&&rec.starts.join()==="A",'scout: record saved to own doc '+JSON.stringify(rec));
   ok(Object.keys(st.rows).length===0,'scout: match rows untouched');
   ok(await s.isVisible('#pitForm')&&(await s.textContent('#pitForm h2')).includes('90002'),'scout: next assigned team opened automatically');
   // retry
