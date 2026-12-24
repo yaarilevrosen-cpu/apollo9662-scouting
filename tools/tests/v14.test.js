@@ -37,7 +37,7 @@ function png(w,h){
   await p.setInputFiles('#pitPhoto','/tmp/v14-robot.png');await p.waitForTimeout(600);
   const ph=await T(p,()=>PF.photo);
   ok(ph&&ph.startsWith('data:image/jpeg;base64,')&&ph.length<=9000,'pit: photo shrunk to a small JPEG ('+(ph||"").length+')');
-  await p.click('[data-p1="drive"][data-v="tank"]');await p.click('[data-p1="shooters"][data-v="1"]');await p.click('[data-pm="intake"][data-v="floor"]');await p.click('[data-p1="balls"][data-v="both"]');
+  await p.click('[data-p1="drive"][data-v="tank"]');await p.click('[data-p1="shooters"][data-v="1"]');await p.click('[data-pb="canFlower"][data-v="no"]');await p.click('[data-p1="balls"][data-v="both"]');
 
   await p.fill('#pitBreaks','השרשרת במעלית');
   await p.click('[data-psave]');await p.waitForTimeout(400);
